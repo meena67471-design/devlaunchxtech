@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | EduDLX</title><meta name="robots" content="noindex"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#151515;color:#fff;font-family:Poppins,Arial,sans-serif;text-align:center}a{color:#f7b500;font-weight:600}</style></head><body><main><h1>Page not found</h1><p>Taking you back to the <a id="home" href="/">EduDLX home page</a>…</p></main>
+<script>
+// On github.io the site lives under /repository-name/. On a custom domain it lives at /.
+var first=location.pathname.split('/')[1];
+var base=/\.github\.io$/.test(location.hostname)&&first&&first.indexOf('.')<0?'/'+first+'/':'/';
+document.getElementById('home').href=base;
+if(location.pathname!==base)location.replace(base);
+</script></body></html>
